@@ -1,0 +1,30 @@
+-- KURBAĞA YIKIMI FE EZZZZ BY XXXHUB - Executor ile otomatik çalışan script
+
+-- GUI Yazı
+local txt = Instance.new("BillboardGui", game.Players.LocalPlayer.Character.Head)
+txt.Size = UDim2.new(0, 200, 0, 50)
+txt.StudsOffset = Vector3.new(0, 3, 0)
+txt.AlwaysOnTop = true
+local lbl = Instance.new("TextLabel", txt)
+lbl.Size = UDim2.new(1, 0, 1, 0)
+lbl.BackgroundTransparency = 1
+lbl.Text = "🟢 KURBAĞA YIKIMI FE EZZZZ BY XXXHUB 🐸"
+lbl.TextColor3 = Color3.fromRGB(0, 255, 0)
+lbl.TextScaled = true
+lbl.Font = Enum.Font.FredokaOne
+
+-- Ses
+local sound = Instance.new("Sound", game.Players.LocalPlayer:WaitForChild("PlayerGui"))
+sound.SoundId = "rbxassetid://103522488156551"
+sound.Volume = 5
+sound.Looped = true
+sound:Play()
+
+-- Loop Kod
+while true do
+    task.wait(0.1)
+    local args = {
+        [1] = 2
+    }
+    game:GetService("ReplicatedStorage").meme:FireServer(unpack(args))
+end
